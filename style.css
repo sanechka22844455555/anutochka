@@ -1,0 +1,123 @@
+html {
+    height: 100%;
+    width: 100%;
+}
+@font-face {
+    font-family: 'oliver';
+    src: url(ofont.ru_Shonen.ttf) format('truetype');
+}
+h1{
+    color: #a34040;
+    text-align: center;
+     font-family: 'oliver'
+}
+body{
+    margin: 0;
+    min-height: 100vh;
+    background-image: url(egh.jpg)  ;
+    background-size: cover;
+    background-position: center;
+    font-family: 'oliver';
+}
+.videowrapper{
+    position: relative;
+    width: fit-content;
+    margin: 40px auto;
+
+}
+.hihya{
+    max-width: 370px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border:  10px DASHED #e6525a;
+    border-radius: 15px;
+   
+}
+.around{
+        transform-origin: center;
+        width: 75px;
+        position: absolute;
+        border: 10px solid rgb(226, 226, 226);
+        border-bottom: 30px solid rgb(226, 226, 226);
+        box-shadow: 10px 10px rgba(119, 68, 68, 0.25);
+}
+.top{
+    top: 40px; right: -30px; transform: rotate(6deg)
+    
+}
+.right{
+    top: 130px; left: -50px;
+    transform: rotate(-15deg);
+}
+.left{
+    top: -40px; left: 30px;
+    transform: rotate(7deg);
+}
+.answerbuttons {
+    margin-top: 20px;
+    text-align: center;
+    word-spacing:40px;
+}
+.links{
+    text-decoration: none;
+    color: #861d77;
+    padding: 30px 30px;
+    outline: 8px dashed #e6525a ;
+    outline-offset: 3px;
+    border: 6px solid #e6525a;
+    border-radius: 15px;
+    background-color: #caafb0;
+}
+.yesbtn{
+    display: inline-block;
+    animation: pulse 1.5s infinite ease-in-out;
+    
+    
+}
+@keyframes pulse{
+    0%{transform: scale(1);
+    }
+    50%{transform: scale(1.08);
+    }
+    100%{transform: scale(1);
+    }
+}
+.yesbtn::before {
+  content: "";
+  position: absolute;
+  inset: -75px; 
+  background: radial-gradient(
+    circle,
+    rgba(230, 82, 90, 0.55),
+    transparent 70%
+  );
+  border-radius: 50px;
+  filter: blur(25px);
+  z-index: -1;
+  animation: glow 1.5s infinite ease-in-out;
+}
+@keyframes glow {
+  0% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0.4;
+  }
+}
+
+#no{
+    font-size:18px;
+    padding: 25px 15px;
+    font-family: 'oliver';
+    
+}
+h2{
+    text-align: center;
+    opacity: 20%;
+    color: rgba(255, 0, 85, 0.664);
+}
